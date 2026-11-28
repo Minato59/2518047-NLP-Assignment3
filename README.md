@@ -7,6 +7,9 @@ From-Scratch Three-Stage Retrieval-Augmented Generation (RAG) Pipeline for Groun
 5: Final report
 
 Dataset used 
+
 1-Beauty_5
+
 2-Cell_Phones_and_Accessories_5
+
 3-Sports_and_Outdoors_5
