@@ -1,0 +1,68 @@
+[
+  {
+    "test_idx": 6,
+    "review_text": "I had Jabra when it first came out, its battery stopped charging after 10 months. So I got this one as a replacement, it too stopped charging after a year. This is the problem with all BT earpieces, its battery is not replaceable which can be done if the industry wants to. They make more money by selling the whole unit vs we pay 5-10 dollars to replace battery. This kind of practice is not sustainable. I'm now back to the wired headset.",
+    "true_sentiment": "Negative",
+    "true_category": "Cell Phones",
+    "pred_sentiment": "Negative",
+    "pred_category": "Cell Phones",
+    "reference_explanation": "This cell phones review expresses negative sentiment, summarized as 'toxic disposiable product', citing issues with jabra, first, and came.",
+    "rag_generated": "this cell phones review expresses negative sentiment, summarized as ' great product ', citing issues with works.",
+    "norag_generated": "this cell phones review expresses negative sentiment, summarized as ' great product for the best ', citing issues with these."
+  },
+  {
+    "test_idx": 18,
+    "review_text": "I generally do pretty well with Eucerin products, but unfortunately, this just wasn't it. When I first put it on, I noticed the smell, exactly like sunscreen, and my face (which is already pale) looked like a ghost. It turned my skin white! And I reeked of sunscreen.The biggest disappointment from this product was one of its ingredients: sulfate. If you are sensitive to sulfates in the smallest way, this product will definitely dry out your skin. My skin started flaking off after two weeks of using this lotion, and definitely improved when I stopped. Instead of moisturizing it like it claims to do, it did the complete opposite.Overall, this was disappointing. My skin looked flaky, white, and smelled like sunscreen. There are definitely better moisturizers out on the market.",
+    "true_sentiment": "Negative",
+    "true_category": "Beauty",
+    "pred_sentiment": "Negative",
+    "pred_category": "Beauty",
+    "reference_explanation": "This beauty review expresses negative sentiment, summarized as 'not for me', citing issues with generally, pretty, and eucerin.",
+    "rag_generated": "this beauty review expresses negative sentiment, summarized as ' great product ', citing issues with works.",
+    "norag_generated": "this beauty review expresses negative sentiment, summarized as ' great for the best ', citing issues with these."
+  },
+  {
+    "test_idx": 5,
+    "review_text": "I would say if you are new to fitness these are great.  If not than don't buy these.  They will just sit in your basement.",
+    "true_sentiment": "Neutral",
+    "true_category": "Sports",
+    "pred_sentiment": "Positive",
+    "pred_category": "Sports",
+    "reference_explanation": "This sports review reflects neutral sentiment, noted as 'i wouldn't buy another', highlighting mixed impressions of fitness, these, and great.",
+    "rag_generated": "this sports review conveys positive sentiment, summarized as ' great for the best product ', praising aspects like these.",
+    "norag_generated": "this sports review conveys positive sentiment, summarized as ' great product for the best ', praising aspects like these."
+  },
+  {
+    "test_idx": 9,
+    "review_text": "I'm not keen on the short cable size (seems you have to dish out a lot of money for proper longer cables), but if you don't care about size, these cables are great. They are ideal OEM cables (standard for just about any handset), and so far they've not died on me. I do recommend these, again, if you're not looking for anything particularly long).",
+    "true_sentiment": "Neutral",
+    "true_category": "Cell Phones",
+    "pred_sentiment": "Positive",
+    "pred_category": "Cell Phones",
+    "reference_explanation": "This cell phones review reflects neutral sentiment, noted as 'could be better but still good', highlighting mixed impressions of keen, short, and cable.",
+    "rag_generated": "this cell phones review conveys positive sentiment, summarized as ' great product ', praising aspects like these.",
+    "norag_generated": "this cell phones review conveys positive sentiment, summarized as ' great product for the best ', praising aspects like love."
+  },
+  {
+    "test_idx": 0,
+    "review_text": "Delivered on time as promised and I intend to get a lot of use out of the kit year after year.",
+    "true_sentiment": "Positive",
+    "true_category": "Sports",
+    "pred_sentiment": "Positive",
+    "pred_category": "Sports",
+    "reference_explanation": "This sports review conveys positive sentiment, summarized as 'good product', praising aspects like delivered, time, and promised.",
+    "rag_generated": "this sports review conveys positive sentiment, summarized as ' great product ', praising aspects like these.",
+    "norag_generated": "this sports review conveys positive sentiment, summarized as ' great for the best ', praising aspects like love."
+  },
+  {
+    "test_idx": 1,
+    "review_text": "This is a functional, drop-in lamp replacement for a Surefire flashlight.Not much else you can say ... and now I'm rambling to meet the minimum number of words. :-)",
+    "true_sentiment": "Positive",
+    "true_category": "Sports",
+    "pred_sentiment": "Positive",
+    "pred_category": "Cell Phones",
+    "reference_explanation": "This sports review conveys positive sentiment, summarized as 'surefire makes outstanding products this works well', praising aspects like functional, drop, and lamp.",
+    "rag_generated": "this sports review conveys positive sentiment, summarized as ' great product ', praising aspects like these.",
+    "norag_generated": "this cell phones review conveys positive sentiment, summarized as ' great for the best ', praising aspects like love."
+  }
+]

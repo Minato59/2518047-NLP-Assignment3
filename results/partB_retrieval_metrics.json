@@ -1,0 +1,20 @@
+{
+  "k=1": {
+    "sentiment_precision@k": 0.7697777777777778,
+    "category_precision@k": 0.9162222222222223,
+    "joint_precision@k": 0.7066666666666667,
+    "avg_cosine_similarity": 0.9519722420242097
+  },
+  "k=3": {
+    "sentiment_precision@k": 0.7658518518518518,
+    "category_precision@k": 0.9134814814814813,
+    "joint_precision@k": 0.7015555555555556,
+    "avg_cosine_similarity": 0.9486843431084243
+  },
+  "k=5": {
+    "sentiment_precision@k": 0.7657777777777778,
+    "category_precision@k": 0.9147555555555554,
+    "joint_precision@k": 0.7038222222222221,
+    "avg_cosine_similarity": 0.946690440694491
+  }
+}

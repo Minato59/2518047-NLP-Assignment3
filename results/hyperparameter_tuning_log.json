@@ -1,0 +1,20 @@
+[
+  {
+    "config": "Config A (1L, 2H, d=64, lr=1.5e-3)",
+    "val_loss_ep1": 1.2278,
+    "val_sent_acc_ep1": 0.7464,
+    "val_cat_acc_ep1": 0.8473
+  },
+  {
+    "config": "Config B (2L, 4H, d=128, lr=5.0e-4)",
+    "val_loss_ep1": 1.3039,
+    "val_sent_acc_ep1": 0.7413,
+    "val_cat_acc_ep1": 0.818
+  },
+  {
+    "config": "Config C (2L, 4H, d=128, lr=1.5e-3) [Selected]",
+    "val_loss_ep1": 1.0903,
+    "val_sent_acc_ep1": 0.7691,
+    "val_cat_acc_ep1": 0.89
+  }
+]
